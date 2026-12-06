@@ -6,3 +6,4 @@ __pycache__/
 # raw data is large: download it yourself (see data/raw/README.md)
 data/raw/*.csv
 data/processed/
+reports/powerbi/*.csv
